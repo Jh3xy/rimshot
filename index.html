@@ -8,6 +8,11 @@
       content="Rimshot is a card-based joke app powered by JokeAPI."
     >
     <title>Rimshot</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fff8ee'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Grandstander, Arial, sans-serif' font-size='42' font-weight='700' fill='%23a59b8c' stroke='%23fff8ee' stroke-width='5' paint-order='stroke fill'%3ER%3C/text%3E%3C/svg%3E"
+    >
     <script src="https://unpkg.com/lucide@latest"></script>
   </head>
   <body>
@@ -16,13 +21,85 @@
         <a class="app__logo" href="/" aria-label="Rimshot home">Rimshot</a>
 
         <nav class="category-nav" aria-label="Joke categories">
-          <div class="category-nav__list" data-category-list></div>
+          <div class="category-nav__list" data-category-list>
+            <button
+              class="category-nav__pill category-nav__pill--active"
+              type="button"
+              aria-pressed="true"
+              data-category="Any"
+            >
+              Any
+            </button>
+            <button
+              class="category-nav__pill"
+              type="button"
+              aria-pressed="false"
+              data-category="Programming"
+            >
+              Programming
+            </button>
+            <button
+              class="category-nav__pill"
+              type="button"
+              aria-pressed="false"
+              data-category="Pun"
+            >
+              Pun
+            </button>
+            <button
+              class="category-nav__pill"
+              type="button"
+              aria-pressed="false"
+              data-category="Dark"
+            >
+              Dark
+            </button>
+            <button
+              class="category-nav__pill"
+              type="button"
+              aria-pressed="false"
+              data-category="Spooky"
+            >
+              Spooky
+            </button>
+            <button
+              class="category-nav__pill"
+              type="button"
+              aria-pressed="false"
+              data-category="Christmas"
+            >
+              Christmas
+            </button>
+          </div>
         </nav>
       </header>
 
       <main class="app__main">
         <section class="joke-stage" aria-live="polite">
-          <div class="card-stack" data-card-stack></div>
+          <div class="card-stack" data-card-stack>
+            <div class="card card--back" aria-hidden="true"></div>
+            <div class="card card--mid" aria-hidden="true"></div>
+
+            <article class="card card--active">
+              <div class="card__progress" aria-label="Joke progress">
+                <span class="card__progress-fill" style="width: 50%;"></span>
+              </div>
+
+              <p class="card__category">Programming</p>
+
+              <div class="card__body">
+                <p class="card__joke">Why do programmers prefer dark mode?</p>
+              </div>
+
+              <div class="card__decoration" aria-hidden="true"></div>
+
+              <p class="card__hint">tap anywhere to reveal -></p>
+
+              <button class="card__cta" type="button" hidden>
+                Next joke ->
+              </button>
+            </article>
+          </div>
         </section>
 
         <section class="loading" data-loading hidden aria-live="polite">
@@ -48,7 +125,6 @@
     </div>
 
     <script type="module" src="/src/script.js"></script>
-    <!-- Initialize Icon Library -->
     <script>
       lucide.createIcons();
     </script>

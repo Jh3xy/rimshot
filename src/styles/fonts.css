@@ -1,0 +1,49 @@
+
+/* ============================================================
+   Rimshot — Self-hosted variable fonts
+  =================================== */
+ 
+/* Grandstander — upright (covers weight 100–900) */
+@font-face {
+  font-family: 'Grandstander';
+  src: url('/fonts/Grandstander-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+ 
+/* Grandstander — italic (covers weight 100–900) */
+@font-face {
+  font-family: 'Grandstander';
+  src: url('/fonts/Grandstander-Italic-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+ 
+/* Sora — upright (covers weight 100–800) */
+@font-face {
+  font-family: 'Sora';
+  src: url('/fonts/Sora-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+ 
+/* ============================================================
+   Usage reference
+   ============================================================
+   Joke text (setup + punchline) → Grandstander
+     font-family: 'Grandstander', cursive;
+     font-weight: 700;          (setup — bold, commanding)
+     font-weight: 500;          (punchline — medium, different feel)
+     font-style: italic;        (optional punchline treatment)
+ 
+   All UI chrome → Sora
+     font-family: 'Sora', sans-serif;
+     font-weight: 400;          (body, labels)
+     font-weight: 600;          (category buttons, timer label)
+ 
+   Variable font means any weight between the range works —
+   font-weight: 350 or 650 are valid, not just the named stops.
+   ============================================================ */

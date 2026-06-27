@@ -1,124 +1,127 @@
 
-/**
- * variables.css
- * Design tokens extracted from Rimshot screens: 
- * "01 — Setup_2.png", "02 — Revealed_2.png", "A — Long Joke Setup_2.png", 
- * "B — Long Joke Revealed_2.png", "C — Error_2.png", and "D — Loading_2.png".
- * 
- * Base unit: 1rem = 16px
- */
 
 :root {
-  /* ==========================================================================
-     1. Color System (Semantic Tokens)
-     ========================================================================== */
-  
-  /* Brand & Core Global Palettes */
-  --color-brand-primary: #ffb703;
-  --color-brand-primary-light: #ffce7a;
-  --color-brand-primary-lightest: #ffe2a6;
-  
-  --color-accent-blue: #4a90e2;
-  --color-accent-blue-doodle: rgba(74, 144, 226, 0.12);
-  --color-accent-blue-ellipse: rgba(74, 144, 226, 0.10);
-  
-  /* Feedback Semantic States */
-  --color-error-bg: #fdf0f0;
-  --color-error-icon: #e05858;
-  
-  /* Neutral Surfaces & Structural Backgrounds */
-  --color-bg-app: #fff8ee;
-  --color-surface-card: #ffffff;
-  --color-surface-pill-inactive: rgba(255, 255, 255, 0.80);
-  --color-surface-pill-active: rgba(255, 206, 122, 0.70);
-  --color-surface-button-dark: #2d2a26;
-  --color-track-progress: #e4dcd0;
-  
-  /* Borders & Dividers */
-  --color-border-pill: rgba(218, 208, 193, 0.20);
-  --color-divider-card: #e4dcd0;
+  /* Colors */
+  --color-bg: #fff8ee;
+  --color-text: #2d2a26;
+  --color-accent: #ffb703;
+  --color-card-back: #ffce7a;
+  --color-card-mid: #ffe2a6;
+  --color-card-front: #ffffff;
+  --color-muted: #a59b8c;
+  --color-blue: #4a90e2;
+  --color-track: #e4dcd0;
+  --color-divider: #e4dacb;
+  --color-error-red: #dc5050;
+  --color-error-circle: #fde8e8;
+  --color-btn: #2d2a26;
+  --color-pill-active-bg: rgba(255, 206, 122, 0.7);
+  --color-pill-inactive-bg: rgba(255, 255, 255, 0.8);
+  --color-pill-border: rgba(218, 208, 193, 0.3);
 
-  /* Typography Colors */
-  --color-text-primary: #2d2a26;
-  --color-text-secondary: #a59b8c;
-  --color-text-accent: #4a90e2;
+  /* Existing starter-asset aliases */
+  --color-brand-primary: var(--color-accent);
+  --color-brand-primary-light: var(--color-card-back);
+  --color-brand-primary-lightest: var(--color-card-mid);
+  --color-accent-blue: var(--color-blue);
+  --color-accent-blue-doodle: rgba(74, 144, 226, 0.12);
+  --color-accent-blue-ellipse: rgba(74, 144, 226, 0.1);
+  --color-error-bg: var(--color-error-circle);
+  --color-error-icon: var(--color-error-red);
+  --color-bg-app: var(--color-bg);
+  --color-surface-card: var(--color-card-front);
+  --color-surface-pill-inactive: var(--color-pill-inactive-bg);
+  --color-surface-pill-active: var(--color-pill-active-bg);
+  --color-surface-button-dark: var(--color-btn);
+  --color-track-progress: var(--color-track);
+  --color-border-pill: var(--color-pill-border);
+  --color-divider-card: var(--color-divider);
+  --color-text-primary: var(--color-text);
+  --color-text-secondary: var(--color-muted);
+  --color-text-accent: var(--color-blue);
   --color-text-on-dark: #ffffff;
   --color-text-on-active-pill: #ffffff;
 
-
-  /* ==========================================================================
-     2. Typography System
-     ========================================================================== */
-  
-  /* Font Families */
-  --font-family-display: 'Grandstander', cursive, system-ui;
-  --font-family-ui: 'Sora', sans-serif, system-ui;
-
-  /* Font Weights */
+  /* Typography */
+  --font-family-display: 'Grandstander', cursive, system-ui, sans-serif;
+  --font-family-ui: 'Sora', system-ui, sans-serif;
   --font-weight-regular: 400;
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
 
-  /* Font Sizes */
-  --font-size-xs: 0.625rem;    /* 10px -> e.g. Pill Category Overlines */
-  --font-size-sm: 0.8125rem;   /* 13px -> e.g. Pill Text, Subtext Labels */
-  --font-size-base: 0.9375rem; /* 15px -> e.g. Header Metadata / System Time */
-  --font-size-lg: 1.6875rem;   /* 27px -> e.g. App Header "Rimshot" */
-  --font-size-xl: 2.00rem;     /* 32px -> e.g. Main Joke Setup Headline */
+  --font-size-category: 0.625rem;
+  --font-size-pill: 0.8125rem;
+  --font-size-hint: 0.8125rem;
+  --font-size-button: 0.9375rem;
+  --font-size-error-body: 0.875rem;
+  --font-size-setup-muted: 1.1875rem;
+  --font-size-error-title: 1.375rem;
+  --font-size-logo: 1.6875rem;
+  --font-size-punchline: 1.75rem;
+  --font-size-joke: 2rem;
 
-  /* Line Heights */
+  --font-size-desktop-button: 1rem;
+  --font-size-desktop-error-body: 1rem;
+  --font-size-desktop-setup-muted: 1.375rem;
+  --font-size-desktop-error-title: 1.75rem;
+  --font-size-desktop-logo: 2.25rem;
+  --font-size-desktop-punchline: 2.5rem;
+  --font-size-desktop-joke: 2.75rem;
+
+  --line-height-tight: 1.1;
+  --line-height-copy: 1.45;
+  --line-height-joke: 1.25;
+  --line-height-desktop-joke: 3.625rem;
+  --line-height-desktop-punchline: 3.375rem;
+  --letter-spacing-category: 0.1125rem;
+
+  /* Previous generic font aliases */
+  --font-size-xs: var(--font-size-category);
+  --font-size-sm: var(--font-size-pill);
+  --font-size-base: var(--font-size-button);
+  --font-size-lg: var(--font-size-logo);
+  --font-size-xl: var(--font-size-joke);
   --line-height-normal: normal;
-  --line-height-heading: 2.50rem; /* 40px */
+  --line-height-heading: 2.5rem;
 
+  /* Spacing and sizing */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.3125rem;
+  --space-sm: 0.5rem;
+  --space-md: 0.625rem;
+  --space-lg: 0.8125rem;
+  --space-xl: 1rem;
+  --space-2xl: 1.25rem;
+  --space-3xl: 1.5rem;
+  --space-4xl: 1.75rem;
+  --space-5xl: 2rem;
+  --space-6xl: 2.5rem;
 
-  /* ==========================================================================
-     3. Spatial Layout & Dimensions (rem-based)
-     ========================================================================== */
-  
-  /* Spacing Scale */
-  --space-xs: 0.3125rem;  /* 5px */
-  --space-sm: 0.50rem;    /* 8px */
-  --space-md: 0.625rem;   /* 10px */
-  --space-lg: 0.8125rem;  /* 13px */
-  --space-xl: 1.125rem;   /* 18px */
-  --space-2xl: 1.25rem;   /* 20px */
-  --space-3xl: 1.50rem;   /* 24px */
-  --space-4xl: 1.6875rem; /* 27px */
+  --app-min-width: 20rem;
+  --app-min-height: 100svh;
+  --card-width: min(20.875rem, calc(100vw - 2.5rem));
+  --card-max-width-desktop: 32.5rem;
+  --card-height: 27.5rem;
+  --card-padding-mobile: 1.25rem;
+  --card-padding-desktop: 2rem;
+  --progress-bar-height: 0.3125rem;
+  --progress-bar-height-desktop: 0.375rem;
+  --action-button-size: 3.5rem;
 
-  /* Structural Target Container Layout Metrics */
-  --app-min-width: 24.375rem;  /* 390px viewport bounding box */
-  --app-min-height: 52.75rem;  /* 844px viewport bounding box */
-  
-  --card-width: 20.875rem;     /* 334px active view width */
-  --card-height: 27.50rem;     /* 440px active view height */
-  --progress-bar-height: 0.3125rem; /* 5px standard tracking */
-  --action-button-size: 3.50rem;    /* 56px floating media controllers */
+  /* Shape and elevation */
+  --radius-sm: 0.3125rem;
+  --radius-card-mobile: 1.5rem;
+  --radius-card-desktop: 1.75rem;
+  --radius-lg: var(--radius-card-mobile);
+  --radius-full: 99px;
+  --shadow-card: 0 14px 40px rgba(0, 0, 0, 0.13);
+  --shadow-button: 0 4px 14px rgba(0, 0, 0, 0.07);
 
-
-  /* ==========================================================================
-     4. Shape, Borders & Elevations
-     ========================================================================== */
-  
-  /* Border Radii */
-  --radius-sm: 0.3125rem;   /* 5px elements */
-  --radius-lg: 1.50rem;     /* 24px container surfaces */
-  --radius-full: 6.1875rem; /* 99px+ pill profiles, avatars, media triggers */
-
-  /* Elevation Shadows */
-  --shadow-card: 0px 14px 40px rgba(0, 0, 0, 0.13);
-  --shadow-button: 0px 4px 14px rgba(0, 0, 0, 0.07);
-
-
-  /* ==========================================================================
-     5. Micro-Interactions & Rotations (Structural Card Stacking)
-     ========================================================================== */
-  
-  /* Transform offsets matching card stack orientation */
+  /* Motion */
   --transform-stack-mid: rotate(-1.6deg);
   --transform-stack-back: rotate(2.8deg);
-  
-  /* Global Animation/Transition Presets */
-  --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: 150ms ease;
+  --transition-smooth: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-reveal: 300ms ease-out;
 }
-

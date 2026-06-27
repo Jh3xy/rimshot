@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Rimshot is a card-based joke app powered by JokeAPI."
+    >
+    <title>Rimshot</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <div class="app" data-app>
+      <header class="app__header">
+        <a class="app__logo" href="/" aria-label="Rimshot home">Rimshot</a>
+
+        <nav class="category-nav" aria-label="Joke categories">
+          <div class="category-nav__list" data-category-list></div>
+        </nav>
+      </header>
+
+      <main class="app__main">
+        <section class="joke-stage" aria-live="polite">
+          <div class="card-stack" data-card-stack></div>
+        </section>
+
+        <section class="loading" data-loading hidden aria-live="polite">
+          <div class="loading__dots" data-loading-dots></div>
+          <div class="loading__content">
+            <p class="loading__logo">Rimshot</p>
+            <div class="loading__progress" aria-label="Loading joke">
+              <span class="loading__progress-fill"></span>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app__footer" data-controls>
+        <button class="control-button control-button--pause" type="button" data-pause>
+          <span class="control-button__label">Pause</span>
+        </button>
+
+        <button class="control-button control-button--skip" type="button" data-skip>
+          <span class="control-button__label">Skip</span>
+        </button>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/script.js"></script>
+    <!-- Initialize Icon Library -->
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
